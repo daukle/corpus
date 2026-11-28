@@ -29,7 +29,6 @@
       "test-generate-speculative-target",
       "test-llama-context",
       "test-llama-context-model",
-      "test-quant-type-selection",
       "test-speculative-rejection-sampling",
       "test-thread-safety",
       "test-tokenizers-ggml-vocabs",
@@ -42,16 +41,12 @@
     "blockers": [
       "ggml-base",
       "ggml-cpu",
-      "parakeet",
       "project",
       "run-test-parakeet-full-diffusion",
       "run-test-parakeet-full-gb1",
       "run-test-parakeet-full-jfk",
       "test-common-utf8",
       "test-parakeet",
-      "test-parakeet-full-diffusion",
-      "test-parakeet-full-gb1",
-      "test-parakeet-full-jfk",
       "test-vad",
       "test-vad-full",
       "test-whisper-buffer-loader",
@@ -67,8 +62,7 @@
       "test-whisper-cli-tiny",
       "test-whisper-cli-tiny.en",
       "test-whisper-lang-detect-abort",
-      "test-whisper-zero-samples",
-      "whisper"
+      "test-whisper-zero-samples"
     ]
   },
   "cmake/google-googletest": {
