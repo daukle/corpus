@@ -1,7 +1,7 @@
 {
   "cmake/gabime-spdlog": {
     "commit": "79524ddd08a4ec981b7fea76afd08ee05f83755d",
-    "outcome": "proof-failed",
+    "outcome": "proof-only",
     "blockers": []
   },
   "cmake/ggml-org-llama.cpp": {
@@ -419,7 +419,7 @@
   },
   "cmake/thealgorithms-c-plus-plus": {
     "commit": "fdcc29b0ac2848e9d1a8d926e171cc5b39f97759",
-    "outcome": "proof-failed",
+    "outcome": "proof-only",
     "blockers": []
   },
   "gradle/android-architecture-samples": {
@@ -1126,6 +1126,9 @@
     "commit": "b05edef29e730891d2af9817964d16b66a9a66c5",
     "outcome": "blocked",
     "blockers": [
+      "CMakeLists.txt",
+      "cpp_httplib_server_feature_test_openapi_lib",
+      "cpp_httplib_server_petstore_openapi_lib",
       "dependencies.\"@openapitools/typescript-axios-echo-api\"",
       "dependencies.\"@openapitools/typescript-axios-petstore\"",
       "dependencies.\"@openapitools/typescript-encode-decode\"",
@@ -1133,6 +1136,7 @@
       "dependencies.\"@openapitools/typescript-node-encode-decode\"",
       "dependencies.\"@swagger/typescript-fetch-petstore\"",
       "dependencies.\"ts-petstore-client\"",
+      "manifest key",
       "package-lock.json",
       "package.json",
       "scripts.\"browserify\"",
