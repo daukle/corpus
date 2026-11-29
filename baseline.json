@@ -9,7 +9,6 @@
     "outcome": "blocked",
     "blockers": [
       "ggml-base",
-      "ggml-cpu",
       "llama",
       "llama-app",
       "llama-cli",
@@ -19,7 +18,6 @@
       "llama-server-impl",
       "llama-ui",
       "llama-ui-assets",
-      "project",
       "scripts.\"dev\"",
       "server-context",
       "test-download-model",
@@ -34,8 +32,6 @@
     "outcome": "blocked",
     "blockers": [
       "ggml-base",
-      "ggml-cpu",
-      "project",
       "run-test-parakeet-full-diffusion",
       "run-test-parakeet-full-gb1",
       "run-test-parakeet-full-jfk"
@@ -214,7 +210,6 @@
       "malloc_internal",
       "periodic_sampler",
       "poison",
-      "project",
       "protoc",
       "protoc-gen-upb",
       "protoc-gen-upb_minitable",
