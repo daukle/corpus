@@ -18,7 +18,6 @@
       "scripts.\"dev\"",
       "test-download-model",
       "test-eval-callback-download-model",
-      "test-llama-context",
       "test-tokenizers-ggml-vocabs",
       "vendor-hash"
     ]
@@ -791,8 +790,6 @@
       "scripts.\"start:dev\"",
       "scripts.\"test\"",
       "scripts.\"version\"",
-      "set(CMAKE_C_VISIBILITY_PRESET)",
-      "set(CMAKE_VISIBILITY_INLINES_HIDDEN)",
       "yarn.lock"
     ]
   },
