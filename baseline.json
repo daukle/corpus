@@ -56,7 +56,7 @@
   },
   "cmake/protocolbuffers-protobuf": {
     "commit": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
-    "outcome": "proof-failed",
+    "outcome": "proof-only",
     "blockers": []
   },
   "cmake/thealgorithms-c-plus-plus": {
@@ -769,8 +769,6 @@
     "outcome": "blocked",
     "blockers": [
       "CMakeLists.txt",
-      "cpp_httplib_server_feature_test_openapi_lib",
-      "cpp_httplib_server_petstore_openapi_lib",
       "dependencies.\"@openapitools/typescript-axios-echo-api\"",
       "dependencies.\"@openapitools/typescript-axios-petstore\"",
       "dependencies.\"@openapitools/typescript-encode-decode\"",
@@ -793,6 +791,8 @@
       "scripts.\"start:dev\"",
       "scripts.\"test\"",
       "scripts.\"version\"",
+      "set(CMAKE_C_VISIBILITY_PRESET)",
+      "set(CMAKE_VISIBILITY_INLINES_HIDDEN)",
       "yarn.lock"
     ]
   },
